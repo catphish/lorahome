@@ -1,5 +1,4 @@
 (fp_lib_table
   (version 7)
-  (lib (name "2450FM07D0034T")(type "KiCad")(uri "${KIPRJMOD}/2450FM07D0034T")(options "")(descr ""))
   (lib (name "lorahome")(type "KiCad")(uri "/home/charlie/lorahome")(options "")(descr ""))
 )
