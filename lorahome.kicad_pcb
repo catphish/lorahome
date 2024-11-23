@@ -7335,8 +7335,8 @@
 			(justify bottom mirror)
 		)
 	)
-	(gr_text "v0.1"
-		(at 233 118 0)
+	(gr_text "v1.0"
+		(at 225.8 109.6 0)
 		(layer "B.SilkS")
 		(uuid "1dc3a3ab-bb1c-461d-80ec-12f031d0cbb4")
 		(effects
@@ -7385,19 +7385,6 @@
 				(bold yes)
 			)
 			(justify bottom mirror)
-		)
-	)
-	(gr_text "JLCJLCJLCJLC"
-		(at 233 121 0)
-		(layer "B.SilkS")
-		(uuid "be6cc900-faf6-469b-8d5f-58986f97fd5d")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.3)
-				(bold yes)
-			)
-			(justify left bottom mirror)
 		)
 	)
 	(gr_text "DANGER"
