@@ -1,0 +1,9 @@
+{
+  "C_Cpp.default.includePath": [
+    "~/STM32Cube/Repository/STM32Cube_FW_G0_V1.6.2/Drivers/CMSIS/Core/Include",
+    "~/STM32Cube/Repository/STM32Cube_FW_G0_V1.6.2/Drivers/CMSIS/Device/ST/STM32G0xx/Include"
+  ],
+  "files.associations": {
+    "stm32g030xx.h": "c"
+  },
+}
