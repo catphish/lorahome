@@ -1,0 +1,12 @@
+{
+  "C_Cpp.default.includePath": [
+    "~/STM32Cube/Repository/STM32Cube_FW_F4_V1.28.1/Drivers/CMSIS/Core/Include",
+    "~/STM32Cube/Repository/STM32Cube_FW_F4_V1.28.1/Drivers/CMSIS/Device/ST/STM32F4xx/Include"
+  ],
+  "files.associations": {
+    "stm32f407xx.h": "c",
+    "stdint.h": "c",
+    "cloud.h": "c"
+  },
+  "makefile.configureOnOpen": true
+}
