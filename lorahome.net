@@ -1,0 +1,8649 @@
+(export
+	(version "E")
+	(design
+		(source "/home/charlie/lorahome/lorahome.kicad_sch")
+		(date "2026-11-28T18:09:56")
+		(tool "Eeschema 10.0.3")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "lorahome.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "AE1")
+			(value "2.4GHz")
+			(footprint "RF_Antenna:Texas_SWRA117D_2.4GHz_Left")
+			(fields
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "RF_Antenna:Texas_SWRA117D_2.4GHz_Left")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "Antenna_Chip")
+				(description "Ceramic chip antenna with pin for PCB trace")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "antenna")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "db97bb4b-b2fc-4148-9ebc-64d239bd1aa8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C1")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "LCSC") "C1525")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "LCSC")
+				(value "C1525")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2500c2b4-46d7-4f4b-80f7-d451741e2745")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "2.2u")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "LCSC") "C23630")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "LCSC")
+				(value "C23630")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c66efb54-0727-4a05-a312-a3b0218b95a6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C3")
+			(value "2.2u")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "LCSC") "C23630")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "LCSC")
+				(value "C23630")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4c2f71e2-bedd-456b-b930-4b16512c3b9b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C4")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "LCSC") "C1525")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "LCSC")
+				(value "C1525")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "57a93725-2494-49fa-8773-cfcc09da60c4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C5")
+			(value "10n")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "LCSC") "C318577")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "LCSC")
+				(value "C318577")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d631365f-8f17-472e-8244-3f0bae1dca85")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C6")
+			(value "10n")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "LCSC") "C318577")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "LCSC")
+				(value "C318577")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ce22aed4-b38d-431a-9006-b73581189341")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C7")
+			(value "22u")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "LCSC") "C45783")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "LCSC")
+				(value "C45783")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e82885d6-516b-404b-b379-b706a08154bc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C8")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "LCSC") "C1525")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "LCSC")
+				(value "C1525")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "56c82404-453e-4333-a3da-052f428689c7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C9")
+			(value "470n")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "LCSC") "C1623")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "LCSC")
+				(value "C1623")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "564457da-874b-41b5-b27f-101b84f4143f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C10")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "LCSC") "C1525")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "LCSC")
+				(value "C1525")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0cdeb5ec-ee24-480d-95dc-3225a71af36f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C11")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "LCSC") "C1525")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "LCSC")
+				(value "C1525")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2fdc4e20-c942-4c8e-8a96-6f6ae953cabf")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C12")
+			(value "2.2u")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "LCSC") "C23630")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "LCSC")
+				(value "C23630")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "64e41fc0-83c7-4960-8468-84589791b6b1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C13")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "LCSC") "C1525")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "LCSC")
+				(value "C1525")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a412e836-a241-4787-8aa3-0b971db63113")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C14")
+			(value "22u")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "LCSC") "C45783")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "LCSC")
+				(value "C45783")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7fa7c86c-6988-4821-b4f2-c200b87f447b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C15")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "LCSC") "C1525")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "LCSC")
+				(value "C1525")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9d5ce94d-3e98-4638-b2cc-e80fab9dfd75")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C16")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "LCSC") "C1525")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC")
+				(value "C1525")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a77348d1-b28a-4b26-b82f-2e77007c0965")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C17")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "LCSC") "C1525")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC")
+				(value "C1525")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "42407866-a752-427c-bd90-0b6fb15a8979")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C18")
+			(value "18p")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "LCSC") "C1647")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "LCSC")
+				(value "C1647")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "dbcd11ab-79f0-428f-b2a6-f5683628262a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C19")
+			(value "18p")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "LCSC") "C1647")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "LCSC")
+				(value "C1647")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3f54af70-bde5-407d-8b44-307d6b391fd2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C20")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "LCSC") "C1525")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "LCSC")
+				(value "C1525")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3aedf425-10a5-4743-ad4e-1a8414b85148")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C21")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "LCSC") "C1525")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "LCSC")
+				(value "C1525")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "438923aa-b384-4654-898e-e814a2f9dbc6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C22")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "LCSC") "C1525")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "LCSC")
+				(value "C1525")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "985434a0-ec4f-4e02-bdbf-c1e294d230bb")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C23")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "LCSC") "C1525")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "LCSC")
+				(value "C1525")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a758b6ec-c2c6-4d29-8db4-b27c269d7378")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C24")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "LCSC") "C1525")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "LCSC")
+				(value "C1525")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d2bcf171-de69-4eeb-b587-ed0f095fcabb")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C25")
+			(value "100n 100V")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "LCSC") "C28233")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "LCSC")
+				(value "C28233")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "60a42843-dadc-42d0-9074-e161a3dd8b25")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C26")
+			(value "2.2u 100V")
+			(footprint "Capacitor_SMD:C_1210_3225Metric")
+			(fields
+				(field
+					(name "LCSC") "C2803397")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Capacitor_SMD:C_1210_3225Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "LCSC")
+				(value "C2803397")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0b680c86-5ee9-48e6-a94d-1d9c4f24cc7e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C27")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "LCSC") "C1525")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "LCSC")
+				(value "C1525")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c9818599-a700-4adc-88e3-217a9252da81")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C28")
+			(value "22u")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "LCSC") "C45783")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "LCSC")
+				(value "C45783")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5474359c-95a3-479a-aa2c-e9b1122d5c90")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C29")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "LCSC") "C1525")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "LCSC")
+				(value "C1525")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "bfef06ea-52be-46a9-b51a-caa55bd331f5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C30")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "LCSC") "C1525")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "LCSC")
+				(value "C1525")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "407f682f-215a-4928-aa8d-94016fddfd70")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "SMAJ58A")
+			(footprint "Diode_SMD:D_SMA")
+			(datasheet "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet")
+			(description "400W unidirectional Transient Voltage Suppressor, 58.0Vr, SMA(DO-214AC)")
+			(fields
+				(field
+					(name "LCSC") "C132936")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Diode_SMD:D_SMA")
+				(field
+					(name "Datasheet") "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet")
+				(field
+					(name "Description") "400W unidirectional Transient Voltage Suppressor, 58.0Vr, SMA(DO-214AC)")
+			)
+			(libsource
+				(lib "Diode")
+				(part "SMAJ58A")
+				(description "400W unidirectional Transient Voltage Suppressor, 58.0Vr, SMA(DO-214AC)")
+			)
+			(property
+				(name "LCSC")
+				(value "C132936")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "unidirectional diode TVS voltage suppressor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "D*SMA*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "59974750-2655-40cc-a351-058c8e5f5d23")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D2")
+			(value "SS18")
+			(footprint "Diode_SMD:D_SMA")
+			(datasheet "https://www.vishay.com/docs/88746/ss12.pdf")
+			(description "60V 1A Schottky Diode, SMA")
+			(fields
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "LCSC") "C123935")
+				(field
+					(name "Footprint") "Diode_SMD:D_SMA")
+				(field
+					(name "Datasheet") "https://www.vishay.com/docs/88746/ss12.pdf")
+				(field
+					(name "Description") "60V 1A Schottky Diode, SMA")
+			)
+			(libsource
+				(lib "Diode")
+				(part "SS16")
+				(description "60V 1A Schottky Diode, SMA")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "LCSC")
+				(value "C123935")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode Schottky")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "D*SMA*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ec352688-c07f-43ad-be7d-7da25f909ebd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D3")
+			(value "SS18")
+			(footprint "Diode_SMD:D_SMA")
+			(datasheet "https://www.vishay.com/docs/88746/ss12.pdf")
+			(description "60V 1A Schottky Diode, SMA")
+			(fields
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "LCSC") "C123935")
+				(field
+					(name "Footprint") "Diode_SMD:D_SMA")
+				(field
+					(name "Datasheet") "https://www.vishay.com/docs/88746/ss12.pdf")
+				(field
+					(name "Description") "60V 1A Schottky Diode, SMA")
+			)
+			(libsource
+				(lib "Diode")
+				(part "SS16")
+				(description "60V 1A Schottky Diode, SMA")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "LCSC")
+				(value "C123935")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode Schottky")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "D*SMA*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "195f4a50-4fdd-4371-bf8a-01a048801cf6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "FB1")
+			(value "Ferrite_Bead_Small")
+			(footprint "Inductor_SMD:L_0805_2012Metric")
+			(fields
+				(field
+					(name "LCSC") "C1017")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Inductor_SMD:L_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "accesscontrol-rescue")
+				(part "Ferrite_Bead_Small-Device")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C1017")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Inductor_* L_* *Ferrite*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b338efad-257f-4d39-9fd1-01fc424ad053")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "Barrel_Jack")
+			(footprint "Connector_BarrelJack:BarrelJack_Wuerth_6941xx301002")
+			(description "DC Barrel Jack with an internal switch")
+			(fields
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "LCSC") "C720557")
+				(field
+					(name "Footprint") "Connector_BarrelJack:BarrelJack_Wuerth_6941xx301002")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "DC Barrel Jack with an internal switch")
+			)
+			(libsource
+				(lib "Connector")
+				(part "Barrel_Jack_Switch")
+				(description "DC Barrel Jack with an internal switch")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "LCSC")
+				(value "C720557")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "DC power barrel jack connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "BarrelJack*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e08757c2-e8ff-4e91-93e6-c02facdedf8c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "HY931147C")
+			(footprint "Connector_RJ:RJ45_Wuerth_7499111446_Horizontal")
+			(description "RJ45 PoE 10/100 Base-TX Jack with Magnetic Module")
+			(fields
+				(field
+					(name "LCSC") "C91754")
+				(field
+					(name "Footprint") "Connector_RJ:RJ45_Wuerth_7499111446_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "RJ45 PoE 10/100 Base-TX Jack with Magnetic Module")
+			)
+			(libsource
+				(lib "Connector")
+				(part "RJ45_Abracon_ARJP11A-MASA-B-A-EMU2")
+				(description "RJ45 PoE 10/100 Base-TX Jack with Magnetic Module")
+			)
+			(property
+				(name "LCSC")
+				(value "C91754")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "single port ethernet transformer socket poe center-tap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "RJ45*Abracon*ARJP11A?MA*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ae9a877d-6a8b-4fa6-b7e3-f1d3f270bb5a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "SH")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J5")
+			(value "TC2030")
+			(footprint "Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical")
+			(datasheet "https://www.tag-connect.com/wp-content/uploads/bsk-pdf-manager/TC2030-CTX_1.pdf")
+			(description "Tag-Connect ARM Cortex SWD JTAG connector, 6 pin")
+			(fields
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical")
+				(field
+					(name "Datasheet") "https://www.tag-connect.com/wp-content/uploads/bsk-pdf-manager/TC2030-CTX_1.pdf")
+				(field
+					(name "Description") "Tag-Connect ARM Cortex SWD JTAG connector, 6 pin")
+			)
+			(libsource
+				(lib "Connector")
+				(part "Conn_ARM_SWD_TagConnect_TC2030")
+				(description "Tag-Connect ARM Cortex SWD JTAG connector, 6 pin")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Cortex Debug Connector ARM SWD JTAG")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*TC2030*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "76db217b-9f20-41f0-ba52-238ad22bc33e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "L1")
+			(value "22uH")
+			(footprint "Inductor_SMD:L_Sunlord_MWSA0605S")
+			(description "Inductor")
+			(fields
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "LCSC") "C408469")
+				(field
+					(name "Footprint") "Inductor_SMD:L_Sunlord_MWSA0605S")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Inductor")
+			)
+			(libsource
+				(lib "Device")
+				(part "L")
+				(description "Inductor")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "LCSC")
+				(value "C408469")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "inductor choke coil reactor magnetic")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Choke_* *Coil* Inductor_* L_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3d824f35-51f5-4a3b-86e7-872020abea26")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q1")
+			(value "52MHz")
+			(footprint "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm")
+			(fields
+				(field
+					(name "LCSC") "C7302019")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "Crystal_GND24_Small")
+				(description "Four pin crystal, GND on pins 2 and 4, small symbol")
+			)
+			(property
+				(name "LCSC")
+				(value "C7302019")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "quartz ceramic resonator oscillator")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Crystal*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "94e69e54-4a5c-451b-a91c-10eec211026c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "220")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "LCSC") "C22962")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R_Small")
+				(description "Resistor, small symbol")
+			)
+			(property
+				(name "LCSC")
+				(value "C22962")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9af841dd-343a-4f46-9726-ab71721bd3d7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "6.49k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(fields
+				(field
+					(name "LCSC") "C25916")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC")
+				(value "C25916")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4b580e05-0f96-40cb-b9cc-f097dd1db07c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "220")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "LCSC") "C22962")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R_Small")
+				(description "Resistor, small symbol")
+			)
+			(property
+				(name "LCSC")
+				(value "C22962")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1ea69079-2960-49f0-8ee6-8b849f7cb181")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(fields
+				(field
+					(name "LCSC") "C25744")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC")
+				(value "C25744")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "43449335-eae7-408b-b667-904bae89498b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R5")
+			(value "24.9k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(description "Resistor, small symbol")
+			(fields
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "LCSC") "C25874")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor, small symbol")
+			)
+			(libsource
+				(lib "Device")
+				(part "R_Small")
+				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "LCSC")
+				(value "C25874")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4a16ef7f-3215-41dc-8fcf-d277d9e8dff5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R6")
+			(value "178k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(description "Resistor, small symbol")
+			(fields
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "LCSC") "C26995")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor, small symbol")
+			)
+			(libsource
+				(lib "Device")
+				(part "R_Small")
+				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "LCSC")
+				(value "C26995")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8a0bbd8c-8f61-4fb1-917c-5da01cc3aa38")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R7")
+			(value "953")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(description "Resistor, small symbol")
+			(fields
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "LCSC") "C113475")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor, small symbol")
+			)
+			(libsource
+				(lib "Device")
+				(part "R_Small")
+				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "LCSC")
+				(value "C113475")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c838749c-6a97-4689-bebd-6635d8603c03")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R8")
+			(value "10k")
+			(footprint "Resistor_SMD:R_2512_6332Metric")
+			(description "Resistor")
+			(fields
+				(field
+					(name "LCSC") "C25718")
+				(field
+					(name "Footprint") "Resistor_SMD:R_2512_6332Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC")
+				(value "C25718")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "826e7211-2a90-4cf9-9784-f2fbd3daf91b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R9")
+			(value "69.8k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(description "Resistor, small symbol")
+			(fields
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "LCSC") "C517721")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor, small symbol")
+			)
+			(libsource
+				(lib "Device")
+				(part "R_Small")
+				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "LCSC")
+				(value "C517721")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7c0180d8-18f2-4a85-be1f-36ee7b6e8247")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R10")
+			(value "22.1k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(description "Resistor, small symbol")
+			(fields
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "LCSC") "C43473")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor, small symbol")
+			)
+			(libsource
+				(lib "Device")
+				(part "R_Small")
+				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "LCSC")
+				(value "C43473")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b4ea985f-da08-4657-9a92-484a45849c63")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R11")
+			(value "10k")
+			(footprint "Resistor_SMD:R_2512_6332Metric")
+			(description "Resistor")
+			(fields
+				(field
+					(name "LCSC") "C25718")
+				(field
+					(name "Footprint") "Resistor_SMD:R_2512_6332Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC")
+				(value "C25718")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "937903fb-789d-4474-a51b-100f777e1393")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "SX1281")
+			(footprint "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm_ThermalVias")
+			(fields
+				(field
+					(name "LCSC") "C2151551")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm_ThermalVias")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lorahome")
+				(part "SX1281")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C2151551")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c1476891-de0a-44a9-8ff0-0b6bd3f2c51c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "13")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U3")
+			(value "KSZ8081RNA")
+			(footprint "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm")
+			(datasheet "http://ww1.microchip.com/downloads/en/DeviceDoc/00002199A.pdf")
+			(fields
+				(field
+					(name "LCSC") "C100017")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm")
+				(field
+					(name "Datasheet") "http://ww1.microchip.com/downloads/en/DeviceDoc/00002199A.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "accesscontrol-rescue")
+				(part "KSZ8081RNA-Interface_Ethernet")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C100017")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "QFN*1EP*4x4mm*P0.5mm*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "aaae9db4-5b7a-4b11-82ee-e91fd25e3e67")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "9")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U4")
+			(value "TPS2375-1")
+			(footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
+			(datasheet "https://www.ti.com/lit/gpn/tps2375-1")
+			(description "IEEE802.3af PoE Controller, Auto-Retry")
+			(fields
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "LCSC") "C2867397")
+				(field
+					(name "Footprint") "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/gpn/tps2375-1")
+				(field
+					(name "Description") "IEEE802.3af PoE Controller, Auto-Retry")
+			)
+			(libsource
+				(lib "Regulator_Controller")
+				(part "TPS2375-1")
+				(description "IEEE802.3af PoE Controller, Auto-Retry")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "LCSC")
+				(value "C2867397")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "IEEE802.3af PoE")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TSSOP*4.4x3mm*P0.65mm*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "341612bf-4036-407c-92a8-59ad5db66c5e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "5")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U5")
+			(value "STM32F407VGTx")
+			(footprint "Package_QFP:LQFP-100_14x14mm_P0.5mm")
+			(datasheet "http://www.st.com/st-web-ui/static/active/en/resource/technical/document/datasheet/DM00037051.pdf")
+			(fields
+				(field
+					(name "LCSC") "C12345")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Package_QFP:LQFP-100_14x14mm_P0.5mm")
+				(field
+					(name "Datasheet") "http://www.st.com/st-web-ui/static/active/en/resource/technical/document/datasheet/DM00037051.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "accesscontrol-rescue")
+				(part "STM32F407VGTx-MCU_ST_STM32F4")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C12345")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LQFP*14x14mm*P0.5mm*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2122b161-db56-4f85-844a-4f5cd3f13cc2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "94")
+						)
+						(pin
+							(num "49")
+						)
+						(pin
+							(num "73")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "97")
+						)
+						(pin
+							(num "98")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "38")
+						)
+						(pin
+							(num "39")
+						)
+						(pin
+							(num "40")
+						)
+						(pin
+							(num "41")
+						)
+						(pin
+							(num "42")
+						)
+						(pin
+							(num "43")
+						)
+						(pin
+							(num "44")
+						)
+						(pin
+							(num "45")
+						)
+						(pin
+							(num "46")
+						)
+						(pin
+							(num "81")
+						)
+						(pin
+							(num "82")
+						)
+						(pin
+							(num "83")
+						)
+						(pin
+							(num "84")
+						)
+						(pin
+							(num "85")
+						)
+						(pin
+							(num "86")
+						)
+						(pin
+							(num "87")
+						)
+						(pin
+							(num "88")
+						)
+						(pin
+							(num "55")
+						)
+						(pin
+							(num "56")
+						)
+						(pin
+							(num "57")
+						)
+						(pin
+							(num "58")
+						)
+						(pin
+							(num "59")
+						)
+						(pin
+							(num "60")
+						)
+						(pin
+							(num "61")
+						)
+						(pin
+							(num "62")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "74")
+						)
+						(pin
+							(num "50")
+						)
+						(pin
+							(num "99")
+						)
+						(pin
+							(num "75")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "100")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "29")
+						)
+						(pin
+							(num "30")
+						)
+						(pin
+							(num "31")
+						)
+						(pin
+							(num "32")
+						)
+						(pin
+							(num "67")
+						)
+						(pin
+							(num "68")
+						)
+						(pin
+							(num "69")
+						)
+						(pin
+							(num "70")
+						)
+						(pin
+							(num "71")
+						)
+						(pin
+							(num "72")
+						)
+						(pin
+							(num "76")
+						)
+						(pin
+							(num "77")
+						)
+						(pin
+							(num "35")
+						)
+						(pin
+							(num "36")
+						)
+						(pin
+							(num "37")
+						)
+						(pin
+							(num "89")
+						)
+						(pin
+							(num "90")
+						)
+						(pin
+							(num "91")
+						)
+						(pin
+							(num "92")
+						)
+						(pin
+							(num "93")
+						)
+						(pin
+							(num "95")
+						)
+						(pin
+							(num "96")
+						)
+						(pin
+							(num "47")
+						)
+						(pin
+							(num "48")
+						)
+						(pin
+							(num "51")
+						)
+						(pin
+							(num "52")
+						)
+						(pin
+							(num "53")
+						)
+						(pin
+							(num "54")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "33")
+						)
+						(pin
+							(num "34")
+						)
+						(pin
+							(num "63")
+						)
+						(pin
+							(num "64")
+						)
+						(pin
+							(num "65")
+						)
+						(pin
+							(num "66")
+						)
+						(pin
+							(num "78")
+						)
+						(pin
+							(num "79")
+						)
+						(pin
+							(num "80")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U6")
+			(value "LMR51610X")
+			(footprint "Package_TO_SOT_SMD:SOT-23-6")
+			(fields
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "LCSC") "C20539658")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-6")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Regulator_Switching")
+				(part "LMR16006YQ")
+				(description "Simple Switcher Buck Regulator, Vin=4-40V, Iout=600mA, Adjustable output voltage, SOT-23-6 package")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "LCSC")
+				(value "C20539658")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "simple-switcher buck step-down voltage-regulator")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOT?23*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "55d6c47e-073c-44f9-a025-3c3ddd23fa68")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U7")
+			(value "2450FM07D0034T")
+			(footprint "lorahome:2450FM07D0034T")
+			(fields
+				(field
+					(name "LCSC") "C2651081")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "lorahome:2450FM07D0034T")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lorahome")
+				(part "2450FM07D0034T")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C2651081")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ebbee072-8bf7-4d16-b410-a75c8c8cd85b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Y1")
+			(value "25MHz")
+			(footprint "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm")
+			(fields
+				(field
+					(name "LCSC") "C9006")
+				(field
+					(name "Sim.Device")
+				)
+				(field
+					(name "Sim.Pins")
+				)
+				(field
+					(name "Footprint") "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "Crystal_GND24_Small")
+				(description "Four pin crystal, GND on pins 2 and 4, small symbol")
+			)
+			(property
+				(name "LCSC")
+				(value "C9006")
+			)
+			(property
+				(name "Sim.Device")
+				(value "")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "lorahome")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lorahome.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "quartz ceramic resonator oscillator")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Crystal*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9203d86e-23da-4b18-a7ce-abd3029fe53f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Connector")
+			(part "Barrel_Jack_Switch")
+			(description "DC Barrel Jack with an internal switch")
+			(footprints
+				(fp "BarrelJack*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Barrel_Jack_Switch")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "DC Barrel Jack with an internal switch")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector")
+			(part "Conn_ARM_SWD_TagConnect_TC2030")
+			(description "Tag-Connect ARM Cortex SWD JTAG connector, 6 pin")
+			(docs "https://www.tag-connect.com/wp-content/uploads/bsk-pdf-manager/TC2030-CTX_1.pdf")
+			(footprints
+				(fp "*TC2030*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_ARM_SWD_TagConnect_TC2030")
+				(field
+					(name "Footprint") "Connector:Tag-Connect_TC2030-IDC-FP_2x03_P1.27mm_Vertical")
+				(field
+					(name "Datasheet") "https://www.tag-connect.com/wp-content/uploads/bsk-pdf-manager/TC2030-CTX_1.pdf")
+				(field
+					(name "Description") "Tag-Connect ARM Cortex SWD JTAG connector, 6 pin")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "VCC")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "SWDIO")
+					(type "bidirectional")
+				)
+				(pin
+					(num "3")
+					(name "~{RESET}")
+					(type "open_collector")
+				)
+				(pin
+					(num "4")
+					(name "SWCLK")
+					(type "output")
+				)
+				(pin
+					(num "5")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "6")
+					(name "SWO")
+					(type "input")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector")
+			(part "RJ45_Abracon_ARJP11A-MASA-B-A-EMU2")
+			(description "RJ45 PoE 10/100 Base-TX Jack with Magnetic Module")
+			(footprints
+				(fp "RJ45*Abracon*ARJP11A?MA*")
+			)
+			(fields
+				(field
+					(name "Reference") "J2")
+				(field
+					(name "Value") "HY931147C")
+				(field
+					(name "Footprint") "Connector_RJ:RJ45_Wuerth_7499111446_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "RJ45 PoE 10/100 Base-TX Jack with Magnetic Module")
+				(field
+					(name "LCSC") "C91754")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "RD+")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "RD-")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "RCT")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "TCT")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "TD+")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "TD-")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "")
+					(type "power_in")
+				)
+				(pin
+					(num "8")
+					(name "NC")
+					(type "no_connect")
+				)
+				(pin
+					(num "9")
+					(name "V+")
+					(type "power_out")
+				)
+				(pin
+					(num "10")
+					(name "V-")
+					(type "power_out")
+				)
+				(pin
+					(num "11")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "13")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "14")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "SH")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "Antenna_Chip")
+			(description "Ceramic chip antenna with pin for PCB trace")
+			(fields
+				(field
+					(name "Reference") "AE")
+				(field
+					(name "Value") "Antenna_Chip")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Ceramic chip antenna with pin for PCB trace")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "FEED")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "PCB_Trace")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "C")
+			(description "Unpolarized capacitor")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "C_Small")
+			(description "Unpolarized capacitor, small symbol")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C_Small")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor, small symbol")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "Crystal_GND24_Small")
+			(description "Four pin crystal, GND on pins 2 and 4, small symbol")
+			(footprints
+				(fp "Crystal*")
+			)
+			(fields
+				(field
+					(name "Reference") "Y")
+				(field
+					(name "Value") "Crystal_GND24_Small")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Four pin crystal, GND on pins 2 and 4, small symbol")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "4")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "L")
+			(description "Inductor")
+			(footprints
+				(fp "Choke_*")
+				(fp "*Coil*")
+				(fp "Inductor_*")
+				(fp "L_*")
+			)
+			(fields
+				(field
+					(name "Reference") "L")
+				(field
+					(name "Value") "L")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Inductor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R_Small")
+			(description "Resistor, small symbol")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R_Small")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor, small symbol")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Diode")
+			(part "SMAJ58A")
+			(description "400W unidirectional Transient Voltage Suppressor, 58.0Vr, SMA(DO-214AC)")
+			(docs "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet")
+			(footprints
+				(fp "D*SMA*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "SMAJ58A")
+				(field
+					(name "Footprint") "Diode_SMD:D_SMA")
+				(field
+					(name "Datasheet") "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet")
+				(field
+					(name "Description") "400W unidirectional Transient Voltage Suppressor, 58.0Vr, SMA(DO-214AC)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Diode")
+			(part "SS16")
+			(description "60V 1A Schottky Diode, SMA")
+			(docs "https://www.vishay.com/docs/88746/ss12.pdf")
+			(footprints
+				(fp "D*SMA*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "SS16")
+				(field
+					(name "Footprint") "Diode_SMD:D_SMA")
+				(field
+					(name "Datasheet") "https://www.vishay.com/docs/88746/ss12.pdf")
+				(field
+					(name "Description") "60V 1A Schottky Diode, SMA")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Regulator_Controller")
+			(part "TPS2375-1")
+			(description "IEEE802.3af PoE Controller, Auto-Retry")
+			(docs "https://www.ti.com/lit/gpn/tps2375-1")
+			(footprints
+				(fp "TSSOP*4.4x3mm*P0.65mm*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "TPS2375-1")
+				(field
+					(name "Footprint") "Package_SO:TSSOP-8_4.4x3mm_P0.65mm")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/gpn/tps2375-1")
+				(field
+					(name "Description") "IEEE802.3af PoE Controller, Auto-Retry")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "ILIM")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "CLASS")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "DET")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "VSS")
+					(type "power_in")
+				)
+				(pin
+					(num "5")
+					(name "RTN")
+					(type "power_out")
+				)
+				(pin
+					(num "6")
+					(name "PG")
+					(type "open_collector")
+				)
+				(pin
+					(num "7")
+					(name "NC")
+					(type "no_connect")
+				)
+				(pin
+					(num "8")
+					(name "VDD")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "Regulator_Switching")
+			(part "LMR16006YQ")
+			(description "Simple Switcher Buck Regulator, Vin=4-40V, Iout=600mA, Adjustable output voltage, SOT-23-6 package")
+			(docs "http://www.ti.com/lit/ds/symlink/lmr16006y-q1.pdf")
+			(footprints
+				(fp "SOT?23*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "LMR16006YQ")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-6")
+				(field
+					(name "Datasheet") "http://www.ti.com/lit/ds/symlink/lmr16006y-q1.pdf")
+				(field
+					(name "Description") "Simple Switcher Buck Regulator, Vin=4-40V, Iout=600mA, Adjustable output voltage, SOT-23-6 package")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "CB")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "FB")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "~{SHDN}")
+					(type "input")
+				)
+				(pin
+					(num "5")
+					(name "VIN")
+					(type "power_in")
+				)
+				(pin
+					(num "6")
+					(name "SW")
+					(type "output")
+				)
+			)
+		)
+		(libpart
+			(lib "accesscontrol-rescue")
+			(part "Ferrite_Bead_Small-Device")
+			(footprints
+				(fp "Inductor_*")
+				(fp "L_*")
+				(fp "*Ferrite*")
+			)
+			(fields
+				(field
+					(name "Reference") "FB")
+				(field
+					(name "Value") "Device_Ferrite_Bead_Small")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "accesscontrol-rescue")
+			(part "KSZ8081RNA-Interface_Ethernet")
+			(footprints
+				(fp "QFN*1EP*4x4mm*P0.5mm*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "Interface_Ethernet_KSZ8081RNA")
+				(field
+					(name "Footprint") "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "VDD_1.2")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "VDDA_3.3")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "RXM")
+					(type "bidirectional")
+				)
+				(pin
+					(num "4")
+					(name "RXP")
+					(type "bidirectional")
+				)
+				(pin
+					(num "5")
+					(name "TXM")
+					(type "bidirectional")
+				)
+				(pin
+					(num "6")
+					(name "TXP")
+					(type "bidirectional")
+				)
+				(pin
+					(num "7")
+					(name "XO")
+					(type "output")
+				)
+				(pin
+					(num "8")
+					(name "XI")
+					(type "input")
+				)
+				(pin
+					(num "9")
+					(name "REXT")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "MDIO")
+					(type "bidirectional")
+				)
+				(pin
+					(num "11")
+					(name "MDC")
+					(type "input")
+				)
+				(pin
+					(num "12")
+					(name "RXD1")
+					(type "output")
+				)
+				(pin
+					(num "13")
+					(name "RXD0")
+					(type "output")
+				)
+				(pin
+					(num "14")
+					(name "VDDIO")
+					(type "power_in")
+				)
+				(pin
+					(num "15")
+					(name "CRS_DV/PHYAD[1:0]")
+					(type "output")
+				)
+				(pin
+					(num "16")
+					(name "REF_CLK")
+					(type "output")
+				)
+				(pin
+					(num "17")
+					(name "RXER")
+					(type "output")
+				)
+				(pin
+					(num "18")
+					(name "INTRP")
+					(type "bidirectional")
+				)
+				(pin
+					(num "19")
+					(name "TXEN")
+					(type "input")
+				)
+				(pin
+					(num "20")
+					(name "TXD0")
+					(type "input")
+				)
+				(pin
+					(num "21")
+					(name "TXD1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "22")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "23")
+					(name "LED0/ANEN_SPEED")
+					(type "output")
+				)
+				(pin
+					(num "24")
+					(name "~{RST}")
+					(type "input")
+				)
+				(pin
+					(num "25")
+					(name "GND")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "accesscontrol-rescue")
+			(part "STM32F407VGTx-MCU_ST_STM32F4")
+			(footprints
+				(fp "LQFP*14x14mm*P0.5mm*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "MCU_ST_STM32F4_STM32F407VGTx")
+				(field
+					(name "Footprint") "Package_QFP:LQFP-100_14x14mm_P0.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "PE2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "2")
+					(name "PE3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "3")
+					(name "PE4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "4")
+					(name "PE5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "5")
+					(name "PE6")
+					(type "bidirectional")
+				)
+				(pin
+					(num "6")
+					(name "VBAT")
+					(type "power_in")
+				)
+				(pin
+					(num "7")
+					(name "PC13")
+					(type "bidirectional")
+				)
+				(pin
+					(num "8")
+					(name "PC14")
+					(type "bidirectional")
+				)
+				(pin
+					(num "9")
+					(name "PC15")
+					(type "bidirectional")
+				)
+				(pin
+					(num "10")
+					(name "VSS")
+					(type "power_in")
+				)
+				(pin
+					(num "11")
+					(name "VDD")
+					(type "power_in")
+				)
+				(pin
+					(num "12")
+					(name "PH0")
+					(type "input")
+				)
+				(pin
+					(num "13")
+					(name "PH1")
+					(type "input")
+				)
+				(pin
+					(num "14")
+					(name "NRST")
+					(type "input")
+				)
+				(pin
+					(num "15")
+					(name "PC0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "16")
+					(name "PC1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "17")
+					(name "PC2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "18")
+					(name "PC3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "19")
+					(name "VDD")
+					(type "power_in")
+				)
+				(pin
+					(num "20")
+					(name "VSSA")
+					(type "power_in")
+				)
+				(pin
+					(num "21")
+					(name "VREF+")
+					(type "power_in")
+				)
+				(pin
+					(num "22")
+					(name "VDDA")
+					(type "power_in")
+				)
+				(pin
+					(num "23")
+					(name "PA0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "24")
+					(name "PA1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "25")
+					(name "PA2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "26")
+					(name "PA3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "27")
+					(name "VSS")
+					(type "power_in")
+				)
+				(pin
+					(num "28")
+					(name "VDD")
+					(type "power_in")
+				)
+				(pin
+					(num "29")
+					(name "PA4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "30")
+					(name "PA5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "31")
+					(name "PA6")
+					(type "bidirectional")
+				)
+				(pin
+					(num "32")
+					(name "PA7")
+					(type "bidirectional")
+				)
+				(pin
+					(num "33")
+					(name "PC4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "34")
+					(name "PC5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "35")
+					(name "PB0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "36")
+					(name "PB1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "37")
+					(name "PB2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "38")
+					(name "PE7")
+					(type "bidirectional")
+				)
+				(pin
+					(num "39")
+					(name "PE8")
+					(type "bidirectional")
+				)
+				(pin
+					(num "40")
+					(name "PE9")
+					(type "bidirectional")
+				)
+				(pin
+					(num "41")
+					(name "PE10")
+					(type "bidirectional")
+				)
+				(pin
+					(num "42")
+					(name "PE11")
+					(type "bidirectional")
+				)
+				(pin
+					(num "43")
+					(name "PE12")
+					(type "bidirectional")
+				)
+				(pin
+					(num "44")
+					(name "PE13")
+					(type "bidirectional")
+				)
+				(pin
+					(num "45")
+					(name "PE14")
+					(type "bidirectional")
+				)
+				(pin
+					(num "46")
+					(name "PE15")
+					(type "bidirectional")
+				)
+				(pin
+					(num "47")
+					(name "PB10")
+					(type "bidirectional")
+				)
+				(pin
+					(num "48")
+					(name "PB11")
+					(type "bidirectional")
+				)
+				(pin
+					(num "49")
+					(name "VCAP_1")
+					(type "power_in")
+				)
+				(pin
+					(num "50")
+					(name "VDD")
+					(type "power_in")
+				)
+				(pin
+					(num "51")
+					(name "PB12")
+					(type "bidirectional")
+				)
+				(pin
+					(num "52")
+					(name "PB13")
+					(type "bidirectional")
+				)
+				(pin
+					(num "53")
+					(name "PB14")
+					(type "bidirectional")
+				)
+				(pin
+					(num "54")
+					(name "PB15")
+					(type "bidirectional")
+				)
+				(pin
+					(num "55")
+					(name "PD8")
+					(type "bidirectional")
+				)
+				(pin
+					(num "56")
+					(name "PD9")
+					(type "bidirectional")
+				)
+				(pin
+					(num "57")
+					(name "PD10")
+					(type "bidirectional")
+				)
+				(pin
+					(num "58")
+					(name "PD11")
+					(type "bidirectional")
+				)
+				(pin
+					(num "59")
+					(name "PD12")
+					(type "bidirectional")
+				)
+				(pin
+					(num "60")
+					(name "PD13")
+					(type "bidirectional")
+				)
+				(pin
+					(num "61")
+					(name "PD14")
+					(type "bidirectional")
+				)
+				(pin
+					(num "62")
+					(name "PD15")
+					(type "bidirectional")
+				)
+				(pin
+					(num "63")
+					(name "PC6")
+					(type "bidirectional")
+				)
+				(pin
+					(num "64")
+					(name "PC7")
+					(type "bidirectional")
+				)
+				(pin
+					(num "65")
+					(name "PC8")
+					(type "bidirectional")
+				)
+				(pin
+					(num "66")
+					(name "PC9")
+					(type "bidirectional")
+				)
+				(pin
+					(num "67")
+					(name "PA8")
+					(type "bidirectional")
+				)
+				(pin
+					(num "68")
+					(name "PA9")
+					(type "bidirectional")
+				)
+				(pin
+					(num "69")
+					(name "PA10")
+					(type "bidirectional")
+				)
+				(pin
+					(num "70")
+					(name "PA11")
+					(type "bidirectional")
+				)
+				(pin
+					(num "71")
+					(name "PA12")
+					(type "bidirectional")
+				)
+				(pin
+					(num "72")
+					(name "PA13")
+					(type "bidirectional")
+				)
+				(pin
+					(num "73")
+					(name "VCAP_2")
+					(type "power_in")
+				)
+				(pin
+					(num "74")
+					(name "VSS")
+					(type "power_in")
+				)
+				(pin
+					(num "75")
+					(name "VDD")
+					(type "power_in")
+				)
+				(pin
+					(num "76")
+					(name "PA14")
+					(type "bidirectional")
+				)
+				(pin
+					(num "77")
+					(name "PA15")
+					(type "bidirectional")
+				)
+				(pin
+					(num "78")
+					(name "PC10")
+					(type "bidirectional")
+				)
+				(pin
+					(num "79")
+					(name "PC11")
+					(type "bidirectional")
+				)
+				(pin
+					(num "80")
+					(name "PC12")
+					(type "bidirectional")
+				)
+				(pin
+					(num "81")
+					(name "PD0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "82")
+					(name "PD1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "83")
+					(name "PD2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "84")
+					(name "PD3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "85")
+					(name "PD4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "86")
+					(name "PD5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "87")
+					(name "PD6")
+					(type "bidirectional")
+				)
+				(pin
+					(num "88")
+					(name "PD7")
+					(type "bidirectional")
+				)
+				(pin
+					(num "89")
+					(name "PB3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "90")
+					(name "PB4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "91")
+					(name "PB5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "92")
+					(name "PB6")
+					(type "bidirectional")
+				)
+				(pin
+					(num "93")
+					(name "PB7")
+					(type "bidirectional")
+				)
+				(pin
+					(num "94")
+					(name "BOOT0")
+					(type "input")
+				)
+				(pin
+					(num "95")
+					(name "PB8")
+					(type "bidirectional")
+				)
+				(pin
+					(num "96")
+					(name "PB9")
+					(type "bidirectional")
+				)
+				(pin
+					(num "97")
+					(name "PE0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "98")
+					(name "PE1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "99")
+					(name "VSS")
+					(type "power_in")
+				)
+				(pin
+					(num "100")
+					(name "VDD")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "lorahome")
+			(part "2450FM07D0034T")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "IN")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "unspecified")
+				)
+				(pin
+					(num "3")
+					(name "OUT")
+					(type "unspecified")
+				)
+				(pin
+					(num "4")
+					(name "GND")
+					(type "unspecified")
+				)
+			)
+		)
+		(libpart
+			(lib "lorahome")
+			(part "SX1281")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "SX1281")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "VR_PA")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "VDD_IN")
+					(type "unspecified")
+				)
+				(pin
+					(num "3")
+					(name "NRESET")
+					(type "unspecified")
+				)
+				(pin
+					(num "4")
+					(name "XTA")
+					(type "unspecified")
+				)
+				(pin
+					(num "5")
+					(name "GND")
+					(type "unspecified")
+				)
+				(pin
+					(num "6")
+					(name "XTB")
+					(type "unspecified")
+				)
+				(pin
+					(num "7")
+					(name "BUSY")
+					(type "unspecified")
+				)
+				(pin
+					(num "8")
+					(name "DIO1")
+					(type "unspecified")
+				)
+				(pin
+					(num "9")
+					(name "DIO2")
+					(type "unspecified")
+				)
+				(pin
+					(num "10")
+					(name "DIO3")
+					(type "unspecified")
+				)
+				(pin
+					(num "11")
+					(name "VBAT_IO")
+					(type "unspecified")
+				)
+				(pin
+					(num "12")
+					(name "DCC_FB")
+					(type "unspecified")
+				)
+				(pin
+					(num "13")
+					(name "GND")
+					(type "unspecified")
+				)
+				(pin
+					(num "14")
+					(name "DCC_SW")
+					(type "unspecified")
+				)
+				(pin
+					(num "15")
+					(name "VBAT")
+					(type "unspecified")
+				)
+				(pin
+					(num "16")
+					(name "MISO_TX")
+					(type "unspecified")
+				)
+				(pin
+					(num "17")
+					(name "MOSI_RX")
+					(type "unspecified")
+				)
+				(pin
+					(num "18")
+					(name "SCK_RTSN")
+					(type "unspecified")
+				)
+				(pin
+					(num "19")
+					(name "NSS_CTS")
+					(type "unspecified")
+				)
+				(pin
+					(num "20")
+					(name "GND")
+					(type "unspecified")
+				)
+				(pin
+					(num "21")
+					(name "GND")
+					(type "unspecified")
+				)
+				(pin
+					(num "22")
+					(name "RFIO")
+					(type "unspecified")
+				)
+				(pin
+					(num "23")
+					(name "GND")
+					(type "unspecified")
+				)
+				(pin
+					(num "24")
+					(name "GND")
+					(type "unspecified")
+				)
+				(pin
+					(num "25")
+					(name "GND")
+					(type "unspecified")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Connector")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector.kicad_sym")
+		)
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+		(library
+			(logical "Diode")
+			(uri "${KICAD10_SYMBOL_DIR}/Diode.kicad_sym")
+		)
+		(library
+			(logical "Regulator_Controller")
+			(uri "${KICAD10_SYMBOL_DIR}/Regulator_Controller.kicad_sym")
+		)
+		(library
+			(logical "Regulator_Switching")
+			(uri "${KICAD10_SYMBOL_DIR}/Regulator_Switching.kicad_sym")
+		)
+		(library
+			(logical "lorahome")
+			(uri "${KIPRJMOD}/lorahome.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "+3V3")
+			(class "Default")
+			(node
+				(ref "C10")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C14")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C15")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C20")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C21")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C22")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C23")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C24")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C28")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C29")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C30")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C8")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "FB1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "11")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "13")
+				(pintype "passive")
+			)
+			(node
+				(ref "J5")
+				(pin "1")
+				(pinfunction "VCC_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "L1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "11")
+				(pinfunction "VBAT_IO_11")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "15")
+				(pinfunction "VBAT_15")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U3")
+				(pin "14")
+				(pinfunction "VDDIO_14")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U5")
+				(pin "100")
+				(pinfunction "VDD_100")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U5")
+				(pin "11")
+				(pinfunction "VDD_11")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U5")
+				(pin "19")
+				(pinfunction "VDD_19")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U5")
+				(pin "21")
+				(pinfunction "VREF+_21")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U5")
+				(pin "22")
+				(pinfunction "VDDA_22")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U5")
+				(pin "28")
+				(pinfunction "VDD_28")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U5")
+				(pin "50")
+				(pinfunction "VDD_50")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U5")
+				(pin "6")
+				(pinfunction "VBAT_6")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U5")
+				(pin "75")
+				(pinfunction "VDD_75")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "2")
+			(name "+48V")
+			(class "Default")
+			(node
+				(ref "C26")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D2")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D3")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "4")
+				(pinfunction "~{SHDN}_4")
+				(pintype "input")
+			)
+			(node
+				(ref "U6")
+				(pin "5")
+				(pinfunction "VIN_5")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "3")
+			(name "/V_DCC")
+			(class "Default")
+			(node
+				(ref "C6")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C9")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "12")
+				(pinfunction "DCC_FB_12")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "VDD_IN_2")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "4")
+			(name "BUSY")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "7")
+				(pinfunction "BUSY_7")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U5")
+				(pin "58")
+				(pinfunction "PD11_58")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "5")
+			(name "DIO1")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "8")
+				(pinfunction "DIO1_8")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U5")
+				(pin "57")
+				(pinfunction "PD10_57")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "6")
+			(name "DIO2")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "9")
+				(pinfunction "DIO2_9")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U5")
+				(pin "56")
+				(pinfunction "PD9_56")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "7")
+			(name "DIO3")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "10")
+				(pinfunction "DIO3_10")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U5")
+				(pin "55")
+				(pinfunction "PD8_55")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "8")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "AE1")
+				(pin "2")
+				(pinfunction "PCB_Trace_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C10")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C11")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C12")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C13")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C14")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C15")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C16")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C17")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C18")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C19")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C20")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C21")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C22")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C23")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C24")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C26")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C28")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C29")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C30")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C6")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C7")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C8")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C9")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "3")
+				(pintype "passive")
+			)
+			(node
+				(ref "J5")
+				(pin "5")
+				(pinfunction "GND_5")
+				(pintype "power_in")
+			)
+			(node
+				(ref "Q1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "4")
+				(pinfunction "4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R10")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R11")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R8")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "13")
+				(pinfunction "GND_13")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "20")
+				(pinfunction "GND_20")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "21")
+				(pinfunction "GND_21")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "23")
+				(pinfunction "GND_23")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "24")
+				(pinfunction "GND_24")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "25")
+				(pinfunction "GND_25")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "5")
+				(pinfunction "GND_5")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U3")
+				(pin "22")
+				(pinfunction "GND_22")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "25")
+				(pinfunction "GND_25")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "5")
+				(pinfunction "RTN_5")
+				(pintype "power_out")
+			)
+			(node
+				(ref "U5")
+				(pin "10")
+				(pinfunction "VSS_10")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U5")
+				(pin "20")
+				(pinfunction "VSSA_20")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U5")
+				(pin "27")
+				(pinfunction "VSS_27")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U5")
+				(pin "74")
+				(pinfunction "VSS_74")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U5")
+				(pin "94")
+				(pinfunction "BOOT0_94")
+				(pintype "input")
+			)
+			(node
+				(ref "U5")
+				(pin "99")
+				(pinfunction "VSS_99")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U6")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U7")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U7")
+				(pin "4")
+				(pinfunction "GND_4")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "Y1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Y1")
+				(pin "4")
+				(pinfunction "4_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "LED_G")
+			(class "Default")
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "26")
+				(pinfunction "PA3_26")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "10")
+			(name "LED_Y")
+			(class "Default")
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "23")
+				(pinfunction "LED0/ANEN_SPEED_23")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "11")
+			(name "LORA_RST")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "3")
+				(pinfunction "NRESET_3")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U5")
+				(pin "59")
+				(pinfunction "PD12_59")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "12")
+			(name "MISO")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "16")
+				(pinfunction "MISO_TX_16")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U5")
+				(pin "90")
+				(pinfunction "PB4_90")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "13")
+			(name "MOSI")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "17")
+				(pinfunction "MOSI_RX_17")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U5")
+				(pin "91")
+				(pinfunction "PB5_91")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "14")
+			(name "NRST")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J5")
+				(pin "3")
+				(pinfunction "~{RESET}_3")
+				(pintype "open_collector")
+			)
+			(node
+				(ref "U5")
+				(pin "14")
+				(pinfunction "NRST_14")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "15")
+			(name "NSS")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "19")
+				(pinfunction "NSS_CTS_19")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U5")
+				(pin "54")
+				(pinfunction "PB15_54")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "16")
+			(name "Net-(AE1-FEED)")
+			(class "Default")
+			(node
+				(ref "AE1")
+				(pin "1")
+				(pinfunction "FEED_1")
+				(pintype "input")
+			)
+			(node
+				(ref "U7")
+				(pin "3")
+				(pinfunction "OUT_3")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "17")
+			(name "Net-(D3-A)")
+			(class "Default")
+			(node
+				(ref "D3")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "18")
+			(name "Net-(J2-Pad12)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "12")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "19")
+			(name "Net-(J2-Pad14)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "14")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "20")
+			(name "Net-(J2-RCT)")
+			(class "Default")
+			(node
+				(ref "C17")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "3")
+				(pinfunction "RCT_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "21")
+			(name "Net-(J2-TCT)")
+			(class "Default")
+			(node
+				(ref "C16")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "4")
+				(pinfunction "TCT_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "22")
+			(name "Net-(U1-RFIO)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "22")
+				(pinfunction "RFIO_22")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U7")
+				(pin "1")
+				(pinfunction "IN_1")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "23")
+			(name "Net-(U1-VR_PA)")
+			(class "Default")
+			(node
+				(ref "C5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "VR_PA_1")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "24")
+			(name "Net-(U1-XTA)")
+			(class "Default")
+			(node
+				(ref "Q1")
+				(pin "3")
+				(pinfunction "3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "4")
+				(pinfunction "XTA_4")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "25")
+			(name "Net-(U1-XTB)")
+			(class "Default")
+			(node
+				(ref "Q1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "6")
+				(pinfunction "XTB_6")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "26")
+			(name "Net-(U3-REXT)")
+			(class "Default")
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "9")
+				(pinfunction "REXT_9")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "27")
+			(name "Net-(U3-VDDA_3.3)")
+			(class "Default")
+			(node
+				(ref "C11")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C7")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "FB1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "2")
+				(pinfunction "VDDA_3.3_2")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "28")
+			(name "Net-(U3-VDD_1.2)")
+			(class "Default")
+			(node
+				(ref "C12")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C13")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "1")
+				(pinfunction "VDD_1.2_1")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "29")
+			(name "Net-(U3-XI)")
+			(class "Default")
+			(node
+				(ref "C19")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "8")
+				(pinfunction "XI_8")
+				(pintype "input")
+			)
+			(node
+				(ref "Y1")
+				(pin "3")
+				(pinfunction "3_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "30")
+			(name "Net-(U3-XO)")
+			(class "Default")
+			(node
+				(ref "C18")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "7")
+				(pinfunction "XO_7")
+				(pintype "output")
+			)
+			(node
+				(ref "Y1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "31")
+			(name "Net-(U4-CLASS)")
+			(class "Default")
+			(node
+				(ref "R7")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "2")
+				(pinfunction "CLASS_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "32")
+			(name "Net-(U4-DET)")
+			(class "Default")
+			(node
+				(ref "R5")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "3")
+				(pinfunction "DET_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "33")
+			(name "Net-(U4-ILIM)")
+			(class "Default")
+			(node
+				(ref "R6")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "1")
+				(pinfunction "ILIM_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "34")
+			(name "Net-(U5-VCAP_1)")
+			(class "Default")
+			(node
+				(ref "C2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "49")
+				(pinfunction "VCAP_1_49")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "35")
+			(name "Net-(U5-VCAP_2)")
+			(class "Default")
+			(node
+				(ref "C3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "73")
+				(pinfunction "VCAP_2_73")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "36")
+			(name "Net-(U6-CB)")
+			(class "Default")
+			(node
+				(ref "C27")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "1")
+				(pinfunction "CB_1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "37")
+			(name "Net-(U6-FB)")
+			(class "Default")
+			(node
+				(ref "R10")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "3")
+				(pinfunction "FB_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "38")
+			(name "Net-(U6-SW)")
+			(class "Default")
+			(node
+				(ref "C27")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "L1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "6")
+				(pinfunction "SW_6")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "39")
+			(name "POE+")
+			(class "Default")
+			(node
+				(ref "C25")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "A1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D2")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "9")
+				(pinfunction "V+_9")
+				(pintype "power_out")
+			)
+			(node
+				(ref "R11")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R8")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "8")
+				(pinfunction "VDD_8")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "40")
+			(name "POE-")
+			(class "Default")
+			(node
+				(ref "C25")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "A2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "10")
+				(pinfunction "V-_10")
+				(pintype "power_out")
+			)
+			(node
+				(ref "R6")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R7")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "4")
+				(pinfunction "VSS_4")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "41")
+			(name "RMII_CRSDV")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "15")
+				(pinfunction "CRS_DV/PHYAD[1:0]_15")
+				(pintype "output")
+			)
+			(node
+				(ref "U5")
+				(pin "32")
+				(pinfunction "PA7_32")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "42")
+			(name "RMII_MDC")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "11")
+				(pinfunction "MDC_11")
+				(pintype "input")
+			)
+			(node
+				(ref "U5")
+				(pin "16")
+				(pinfunction "PC1_16")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "43")
+			(name "RMII_MDIO")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "10")
+				(pinfunction "MDIO_10")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U5")
+				(pin "25")
+				(pinfunction "PA2_25")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "44")
+			(name "RMII_REFCLK")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "16")
+				(pinfunction "REF_CLK_16")
+				(pintype "output")
+			)
+			(node
+				(ref "U5")
+				(pin "24")
+				(pinfunction "PA1_24")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "45")
+			(name "RMII_RST")
+			(class "Default")
+			(node
+				(ref "R4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "24")
+				(pinfunction "~{RST}_24")
+				(pintype "input")
+			)
+			(node
+				(ref "U5")
+				(pin "53")
+				(pinfunction "PB14_53")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "46")
+			(name "RMII_RXD0")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "13")
+				(pinfunction "RXD0_13")
+				(pintype "output")
+			)
+			(node
+				(ref "U5")
+				(pin "33")
+				(pinfunction "PC4_33")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "47")
+			(name "RMII_RXD1")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "12")
+				(pinfunction "RXD1_12")
+				(pintype "output")
+			)
+			(node
+				(ref "U5")
+				(pin "34")
+				(pinfunction "PC5_34")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "48")
+			(name "RMII_TXD0")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "20")
+				(pinfunction "TXD0_20")
+				(pintype "input")
+			)
+			(node
+				(ref "U5")
+				(pin "51")
+				(pinfunction "PB12_51")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "49")
+			(name "RMII_TXD1")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "21")
+				(pinfunction "TXD1_21")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U5")
+				(pin "52")
+				(pinfunction "PB13_52")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "50")
+			(name "RMII_TXEN")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "19")
+				(pinfunction "TXEN_19")
+				(pintype "input")
+			)
+			(node
+				(ref "U5")
+				(pin "48")
+				(pinfunction "PB11_48")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "51")
+			(name "RX+")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "1")
+				(pinfunction "RD+_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "4")
+				(pinfunction "RXP_4")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "52")
+			(name "RX-")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "RD-_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "3")
+				(pinfunction "RXM_3")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "53")
+			(name "SCK")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "18")
+				(pinfunction "SCK_RTSN_18")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U5")
+				(pin "89")
+				(pinfunction "PB3_89")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "54")
+			(name "SWCLK")
+			(class "Default")
+			(node
+				(ref "J5")
+				(pin "4")
+				(pinfunction "SWCLK_4")
+				(pintype "output")
+			)
+			(node
+				(ref "U5")
+				(pin "76")
+				(pinfunction "PA14_76")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "55")
+			(name "SWDIO")
+			(class "Default")
+			(node
+				(ref "J5")
+				(pin "2")
+				(pinfunction "SWDIO_2")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U5")
+				(pin "72")
+				(pinfunction "PA13_72")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "56")
+			(name "TX+")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "5")
+				(pinfunction "TD+_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "6")
+				(pinfunction "TXP_6")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "57")
+			(name "TX-")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "6")
+				(pinfunction "TD-_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "5")
+				(pinfunction "TXM_5")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "58")
+			(name "USART_TX")
+			(class "Default")
+			(node
+				(ref "J5")
+				(pin "6")
+				(pinfunction "SWO_6")
+				(pintype "input")
+			)
+			(node
+				(ref "U5")
+				(pin "68")
+				(pinfunction "PA9_68")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "59")
+			(name "unconnected-(J2-NC-Pad8)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "8")
+				(pinfunction "NC_8")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "60")
+			(name "unconnected-(J2-Pad7)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "7")
+				(pintype "power_in+no_connect")
+			)
+		)
+		(net
+			(code "61")
+			(name "unconnected-(J2-PadSH)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "SH")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "62")
+			(name "unconnected-(U1-DCC_SW-Pad14)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "14")
+				(pinfunction "DCC_SW_14")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "63")
+			(name "unconnected-(U3-INTRP-Pad18)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "18")
+				(pinfunction "INTRP_18")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "64")
+			(name "unconnected-(U3-RXER-Pad17)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "17")
+				(pinfunction "RXER_17")
+				(pintype "output+no_connect")
+			)
+		)
+		(net
+			(code "65")
+			(name "unconnected-(U4-NC-Pad7)")
+			(class "Default")
+			(node
+				(ref "U4")
+				(pin "7")
+				(pinfunction "NC_7")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "66")
+			(name "unconnected-(U4-PG-Pad6)")
+			(class "Default")
+			(node
+				(ref "U4")
+				(pin "6")
+				(pinfunction "PG_6")
+				(pintype "open_collector+no_connect")
+			)
+		)
+		(net
+			(code "67")
+			(name "unconnected-(U5-PA0-Pad23)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "23")
+				(pinfunction "PA0_23")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "68")
+			(name "unconnected-(U5-PA4-Pad29)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "29")
+				(pinfunction "PA4_29")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "69")
+			(name "unconnected-(U5-PA5-Pad30)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "30")
+				(pinfunction "PA5_30")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "70")
+			(name "unconnected-(U5-PA6-Pad31)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "31")
+				(pinfunction "PA6_31")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "71")
+			(name "unconnected-(U5-PA8-Pad67)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "67")
+				(pinfunction "PA8_67")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "72")
+			(name "unconnected-(U5-PA10-Pad69)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "69")
+				(pinfunction "PA10_69")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "73")
+			(name "unconnected-(U5-PA11-Pad70)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "70")
+				(pinfunction "PA11_70")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "74")
+			(name "unconnected-(U5-PA12-Pad71)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "71")
+				(pinfunction "PA12_71")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "75")
+			(name "unconnected-(U5-PA15-Pad77)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "77")
+				(pinfunction "PA15_77")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "76")
+			(name "unconnected-(U5-PB0-Pad35)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "35")
+				(pinfunction "PB0_35")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "77")
+			(name "unconnected-(U5-PB1-Pad36)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "36")
+				(pinfunction "PB1_36")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "78")
+			(name "unconnected-(U5-PB2-Pad37)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "37")
+				(pinfunction "PB2_37")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "79")
+			(name "unconnected-(U5-PB6-Pad92)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "92")
+				(pinfunction "PB6_92")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "80")
+			(name "unconnected-(U5-PB7-Pad93)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "93")
+				(pinfunction "PB7_93")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "81")
+			(name "unconnected-(U5-PB8-Pad95)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "95")
+				(pinfunction "PB8_95")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "82")
+			(name "unconnected-(U5-PB9-Pad96)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "96")
+				(pinfunction "PB9_96")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "83")
+			(name "unconnected-(U5-PB10-Pad47)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "47")
+				(pinfunction "PB10_47")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "84")
+			(name "unconnected-(U5-PC0-Pad15)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "15")
+				(pinfunction "PC0_15")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "85")
+			(name "unconnected-(U5-PC2-Pad17)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "17")
+				(pinfunction "PC2_17")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "86")
+			(name "unconnected-(U5-PC3-Pad18)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "18")
+				(pinfunction "PC3_18")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "87")
+			(name "unconnected-(U5-PC6-Pad63)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "63")
+				(pinfunction "PC6_63")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "88")
+			(name "unconnected-(U5-PC7-Pad64)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "64")
+				(pinfunction "PC7_64")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "89")
+			(name "unconnected-(U5-PC8-Pad65)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "65")
+				(pinfunction "PC8_65")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "90")
+			(name "unconnected-(U5-PC9-Pad66)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "66")
+				(pinfunction "PC9_66")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "91")
+			(name "unconnected-(U5-PC10-Pad78)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "78")
+				(pinfunction "PC10_78")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "92")
+			(name "unconnected-(U5-PC11-Pad79)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "79")
+				(pinfunction "PC11_79")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "93")
+			(name "unconnected-(U5-PC12-Pad80)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "80")
+				(pinfunction "PC12_80")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "94")
+			(name "unconnected-(U5-PC13-Pad7)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "7")
+				(pinfunction "PC13_7")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "95")
+			(name "unconnected-(U5-PC14-Pad8)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "8")
+				(pinfunction "PC14_8")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "96")
+			(name "unconnected-(U5-PC15-Pad9)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "9")
+				(pinfunction "PC15_9")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "97")
+			(name "unconnected-(U5-PD0-Pad81)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "81")
+				(pinfunction "PD0_81")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "98")
+			(name "unconnected-(U5-PD1-Pad82)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "82")
+				(pinfunction "PD1_82")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "99")
+			(name "unconnected-(U5-PD2-Pad83)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "83")
+				(pinfunction "PD2_83")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "100")
+			(name "unconnected-(U5-PD3-Pad84)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "84")
+				(pinfunction "PD3_84")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "101")
+			(name "unconnected-(U5-PD4-Pad85)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "85")
+				(pinfunction "PD4_85")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "102")
+			(name "unconnected-(U5-PD5-Pad86)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "86")
+				(pinfunction "PD5_86")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "103")
+			(name "unconnected-(U5-PD6-Pad87)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "87")
+				(pinfunction "PD6_87")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "104")
+			(name "unconnected-(U5-PD7-Pad88)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "88")
+				(pinfunction "PD7_88")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "105")
+			(name "unconnected-(U5-PD13-Pad60)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "60")
+				(pinfunction "PD13_60")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "106")
+			(name "unconnected-(U5-PD14-Pad61)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "61")
+				(pinfunction "PD14_61")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "107")
+			(name "unconnected-(U5-PD15-Pad62)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "62")
+				(pinfunction "PD15_62")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "108")
+			(name "unconnected-(U5-PE0-Pad97)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "97")
+				(pinfunction "PE0_97")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "109")
+			(name "unconnected-(U5-PE1-Pad98)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "98")
+				(pinfunction "PE1_98")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "110")
+			(name "unconnected-(U5-PE2-Pad1)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "1")
+				(pinfunction "PE2_1")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "111")
+			(name "unconnected-(U5-PE3-Pad2)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "2")
+				(pinfunction "PE3_2")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "112")
+			(name "unconnected-(U5-PE4-Pad3)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "3")
+				(pinfunction "PE4_3")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "113")
+			(name "unconnected-(U5-PE5-Pad4)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "4")
+				(pinfunction "PE5_4")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "114")
+			(name "unconnected-(U5-PE6-Pad5)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "5")
+				(pinfunction "PE6_5")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "115")
+			(name "unconnected-(U5-PE7-Pad38)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "38")
+				(pinfunction "PE7_38")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "116")
+			(name "unconnected-(U5-PE8-Pad39)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "39")
+				(pinfunction "PE8_39")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "117")
+			(name "unconnected-(U5-PE9-Pad40)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "40")
+				(pinfunction "PE9_40")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "118")
+			(name "unconnected-(U5-PE10-Pad41)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "41")
+				(pinfunction "PE10_41")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "119")
+			(name "unconnected-(U5-PE11-Pad42)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "42")
+				(pinfunction "PE11_42")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "120")
+			(name "unconnected-(U5-PE12-Pad43)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "43")
+				(pinfunction "PE12_43")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "121")
+			(name "unconnected-(U5-PE13-Pad44)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "44")
+				(pinfunction "PE13_44")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "122")
+			(name "unconnected-(U5-PE14-Pad45)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "45")
+				(pinfunction "PE14_45")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "123")
+			(name "unconnected-(U5-PE15-Pad46)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "46")
+				(pinfunction "PE15_46")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "124")
+			(name "unconnected-(U5-PH0-Pad12)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "12")
+				(pinfunction "PH0_12")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "125")
+			(name "unconnected-(U5-PH1-Pad13)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "13")
+				(pinfunction "PH1_13")
+				(pintype "input")
+			)
+		)
+	)
+)
